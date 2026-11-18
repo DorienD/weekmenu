@@ -82,9 +82,17 @@ Formaat: week · dag · gerecht · keuken · eiwitbron · veg (V) / koolhydraatd
 - do Italiaanse frittata met champignons, broccoli, feta · (V)
 - vr Hollandse gehakt-hachee met rode kool-appel en puree · klassiek NL · rund
 
+## Week 47
+- ma Turkse rode-linzen-pompoensoep (mercimek-stijl) met ei en feta · Turks · linzen/ei (V)
+- di Milde Mexicaanse kalkoen-bowl met spitskoolslaw, puntpaprika, mais · Mexicaans · kalkoen
+- wo Oyakodon: bio-kip en ei op rijst met spitskool-komkommersalade · Japans · kip/ei (K)
+- do Warme salade met geroosterde pompoen, krokante kikkererwten, feta, ei · mediterraan · kikkererwten/ei (V)
+- vr Cottage pie van bio-rundergehakt met bloemkoolpuree · Brits · rund
+
 ## Patronen om bewust te vermijden (afgeleid uit bovenstaande)
 - Maandag is bijna altijd een kip-traybake (wk 34, 40, 41, 43, 45, 46): kies een andere vorm of eiwit.
 - Shakshuka op dinsdag: wk 37, 41, 43, 44, 45. Even niet meer.
 - Gehaktballetjes: wk 33, 41, 43, 44, 45, 46. Boerenkoolstamppot met gehaktballetjes stond al in wk 43.
 - Gevulde paprika/courgette en linzendahl komen ook vaak terug.
 - Nog weinig of niet gedaan: stoofpotjes, soep met brood en ei, bowls/salades met warme eiwitbron, vis (alleen wk 45), Scandinavisch/Frans/Marokkaans vaker dan 1x.
+- Week 47 deed soep (ma), bowl (di), Japans rijstgerecht (wo), warme salade (do), cottage pie (vr): de komende weken geen linzen-/pompoensoep, oyakodon of cottage pie herhalen; pompoen stond in wk 44 en 47.

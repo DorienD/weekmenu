@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><clipPath id='r'><rect x='2' y='2' width='60' height='60' rx='12'/></clipPath></defs><g clip-path='url(%23r)'><rect x='2' y='2' width='60' height='60' fill='%23F2F0E8'/><rect x='2' y='2' width='60' height='10' fill='%23204482'/></g><rect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23111111' stroke-width='4'/><text x='32' y='46' font-family='monospace' font-size='30' font-weight='800' fill='%23111111' text-anchor='middle'>M</text><rect x='16' y='50' width='32' height='5' fill='%23204482'/></svg>">
+<title>Weekly Menu — Week 47</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#111111;
+    --paper:#F2F0E8;
+    --blue:#204482;
+    --pink:#e5b3b6;
+  }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background:var(--paper);
+    color:var(--black);
+    font-family:'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-weight:500;
+    line-height:1.5;
+    padding:0 0 80px 0;
+  }
+  a{ color:var(--blue); text-decoration:underline; text-underline-offset:3px; }
+  a:hover{ color:var(--black); }
+  .wrap{ max-width:1000px; margin:0 auto; padding:0 24px; }
+  .topbar{ background:var(--blue); height:8px; width:100%; }
+  header.hero{ padding:48px 0 30px 0; }
+  h1.title{
+    font-size:clamp(38px,8vw,72px);
+    line-height:1;
+    margin:0 0 4px 0;
+    text-transform:uppercase;
+    letter-spacing:-1px;
+    font-weight:800;
+    display:inline-block;
+    border-bottom:5px solid var(--black);
+    padding-bottom:6px;
+  }
+  h1.title span{ color:var(--blue); }
+  .dek{ margin-top:16px; font-size:16px; font-weight:500; max-width:520px; }
+  .subbar{ margin-top:20px; display:flex; flex-wrap:wrap; gap:8px; }
+  .tag{
+    background:#fff; color:var(--black); border:1.5px solid var(--black);
+    border-radius:20px; padding:5px 14px; font-size:13px;
+    text-transform:uppercase; letter-spacing:0.5px; font-weight:600;
+  }
+  .tag.blue{ background:var(--blue); color:#fff; border-color:var(--blue); }
+  .tag.pink{ background:var(--pink); color:var(--black); border-color:var(--black); }
+  .tag.small{ padding:2px 10px; font-size:10px; }
+  .section{ margin-top:56px; }
+  .section-label{
+    display:inline-block; color:var(--black); text-transform:uppercase;
+    font-size:26px; font-weight:800; letter-spacing:-0.5px; margin:0 0 24px 0;
+    border-bottom:4px solid var(--black); padding-bottom:4px;
+  }
+  .section-label.on-band{ border-bottom-color:var(--blue); color:var(--blue); }
+  ul.plain{ margin:0; padding-left:20px; font-weight:500; }
+  ul.plain li{ margin-bottom:10px; }
+  blockquote.note{
+    background:#fff; border-left:4px solid var(--blue); padding:12px 16px;
+    margin:16px 0 0 0; font-weight:500; font-size:14px;
+  }
+  table{ width:100%; border-collapse:collapse; background:transparent; }
+  th,td{ border-bottom:1px solid #C9C5B8; padding:9px 10px; text-align:left; font-size:14px; font-weight:500; }
+  th{ border-bottom:3px solid var(--black); text-transform:uppercase; font-size:12px; letter-spacing:0.5px; font-weight:700; padding-bottom:8px; }
+  tr:last-child td{ border-bottom:none; }
+  .overzicht-wrap{ background:#fff; border:1.5px solid var(--black); padding:6px 20px; }
+  .recipe{ background:#fff; border:1.5px solid var(--black); padding:22px 24px; margin-bottom:20px; }
+  .recipe:last-child{ margin-bottom:0; }
+  .recipe-head{ display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin-bottom:10px; }
+  .daypill{
+    background:var(--blue); color:#fff; font-size:12px; font-weight:700;
+    letter-spacing:0.5px; padding:4px 12px; border-radius:20px; text-transform:uppercase;
+  }
+  .recipe:nth-child(even) .daypill{ background:var(--black); }
+  .recipe h3{ margin:0; text-transform:uppercase; font-size:19px; font-weight:700; letter-spacing:-0.3px; display:inline; }
+  .recipe .meta{ font-size:12px; font-weight:600; color:#5b5648; text-transform:uppercase; }
+  .recipe h4{ margin:16px 0 8px 0; text-transform:uppercase; font-size:12px; font-weight:700; color:var(--blue); letter-spacing:0.5px; }
+  .recipe p{ font-weight:500; font-size:14.5px; margin:6px 0; }
+  .recipe ol.steps{ margin:0; padding-left:0; list-style:none; counter-reset:step; }
+  .recipe ol.steps li{ counter-increment:step; font-weight:500; font-size:14.5px; margin-bottom:8px; padding-left:30px; position:relative; }
+  .recipe ol.steps li::before{ content:counter(step); position:absolute; left:0; top:0; color:var(--blue); font-weight:800; font-size:13px; }
+  .band{ background:var(--pink); margin-top:56px; padding:48px 0; }
+  .band .section{ margin-top:0; }
+  .stores{ display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  @media (max-width:760px){ .stores{ grid-template-columns:1fr; } }
+  .store{ background:#fff; border:1.5px solid var(--black); padding:16px 18px 8px 18px; }
+  .store .storehead{ text-transform:uppercase; font-size:16px; font-weight:700; letter-spacing:-0.3px; border-bottom:3px solid var(--blue); padding-bottom:8px; margin-bottom:6px; }
+  .store.alt .storehead{ border-bottom-color:var(--black); }
+  .box{ background:#fff; border:1.5px solid var(--black); padding:20px 22px; }
+  .warn{ background:#fff; border-left:4px solid var(--black); padding:14px 18px; font-weight:600; font-size:14px; margin-top:24px; }
+  .warn::before{ content:"⚠ "; }
+  .tip{ background:#fff; border-left:4px solid var(--blue); padding:14px 18px; font-weight:500; font-size:14px; margin-top:14px; }
+  footer{ margin-top:64px; border-top:1.5px solid var(--black); padding-top:18px; text-align:center; font-size:12px; text-transform:uppercase; letter-spacing:1px; color:#5b5648; }
+</style>
+</head>
+<body>
+<div class="topbar"></div>
+<div class="wrap">
+<header class="hero">
+<h1 class="title">WEEKLY<span>MENU</span></h1>
+<p class="dek">Five dinners for two: Turkish soup, a mild Mexican bowl, Japanese oyakodon, a warm Mediterranean salad and a British cottage pie. Mild, garlic-free, about 30 minutes each.</p>
+<div class="subbar"><span class="tag blue">16 – 20 Nov 2026</span><span class="tag">2 people</span><span class="tag">Mon — Fri</span><span class="tag pink">Week 47</span></div>
+</header>
+<section class="section">
+<h2 class="section-label">Weekly Overview</h2>
+<div class="overzicht-wrap"><table><thead><tr><th>Day</th><th>Dish</th><th>kcal</th><th>Protein</th><th>Type</th></tr></thead><tbody><tr><td>Monday</td><td>Turkish red lentil &amp; squash soup (mercimek-style) with egg &amp; feta</td><td>~590</td><td>~30 g</td><td>Low-carb · Veg</td></tr><tr><td>Tuesday</td><td>Mild Mexican turkey bowl with pointed-cabbage slaw, peppers &amp; corn</td><td>~590</td><td>~45 g</td><td>Low-carb</td></tr><tr><td>Wednesday</td><td>Japanese oyakodon: organic chicken &amp; egg on rice, cabbage-cucumber salad</td><td>~630</td><td>~45 g</td><td>Carb day</td></tr><tr><td>Thursday</td><td>Warm salad with roast squash, crispy chickpeas, feta &amp; egg</td><td>~640</td><td>~28 g</td><td>Low-carb · Veg</td></tr><tr><td>Friday</td><td>British cottage pie with organic beef &amp; cauliflower mash</td><td>~600</td><td>~42 g</td><td>Low-carb</td></tr></tbody></table></div>
+</section>
+<section class="section">
+<h2 class="section-label">Recipes</h2>
+<div class="recipe"><div class="recipe-head"><span class="daypill">Mon</span><span class="tag pink small">VEG</span><h3>Turkish red lentil &amp; squash soup with egg &amp; feta</h3></div><div class="meta">30 min · serves 2 · hob</div><h4>Ingredients</h4><p>½ organic butternut squash (about 500 g), peeled and diced; 120 g red lentils, rinsed; 1 onion, chopped; 2 carrots, sliced; 1 tsp olive oil; 1 tbsp tomato paste; 1 tsp cumin, 1 tsp sweet paprika, 1 tsp dried mint; 900 ml water; salt, pepper; juice of ½ lemon; 4 eggs; 75 g feta.</p><h4>Method</h4><ol class="steps"><li>Fry the onion in the oil in a soup pan for 3 minutes.</li><li>Add carrot, squash, tomato paste, cumin and paprika and cook 1 minute.</li><li>Add the lentils and water, bring to the boil and simmer gently for 18 minutes until everything is soft.</li><li>Meanwhile hard-boil the eggs for 8 minutes, cool, peel and halve.</li><li>Blend the soup with a stick blender and season with lemon juice, salt and pepper.</li><li>Serve with the eggs, crumbled feta and a pinch of mint.</li></ol><blockquote class="note">Use water instead of a stock cube (hidden garlic). The other half of the squash is for Thursday; wrapped in the fridge it keeps well. Lentils are the only legume today.</blockquote></div>
+<div class="recipe"><div class="recipe-head"><span class="daypill">Tue</span><h3>Mild Mexican turkey bowl with pointed-cabbage slaw</h3></div><div class="meta">25 min · serves 2 · hob</div><h4>Ingredients</h4><p>400 g turkey mince; ½ pointed cabbage, finely sliced; 2 red pointed peppers, in strips; 1 red onion, half chopped and half in thin rings; 1 small can sweetcorn (about 140 g), drained; 1 tbsp oil; 1 tsp cumin, 1 tsp smoked paprika (mild), 1 tsp dried oregano; salt, pepper; 1 lime; 150 g Greek yoghurt.</p><h4>Method</h4><ol class="steps"><li>Toss the cabbage with the onion rings, juice of ½ lime and a pinch of salt; leave while you cook.</li><li>Fry the turkey mince in the oil until crumbly, about 6 minutes.</li><li>Add the chopped onion, peppers and spices and cook 5 minutes more.</li><li>Stir in the corn and heat for 1 minute.</li><li>Mix the yoghurt with the rest of the lime juice and a pinch of salt.</li><li>Divide slaw and mince between two bowls and spoon the lime yoghurt on top.</li></ol><blockquote class="note">No ready-made taco or fajita seasoning: they almost always contain garlic and chilli. The other half of the cabbage is used on Wednesday.</blockquote></div>
+<div class="recipe"><div class="recipe-head"><span class="daypill">Wed</span><h3>Japanese oyakodon with cabbage-cucumber salad</h3></div><div class="meta">30 min · serves 2 · hob · carb day</div><h4>Ingredients</h4><p>120 g rice; 300 g organic chicken breast, in strips; 4 eggs; 2 onions, in half rings; 3 tbsp soy sauce; 1 tbsp honey; 150 ml water; 1 thumb fresh ginger, grated. Salad: ½ pointed cabbage, very finely sliced; 1 cucumber, thinly sliced; 1 tbsp rice or white wine vinegar; 1 tsp sesame oil; 1 tsp sesame seeds.</p><h4>Method</h4><ol class="steps"><li>Cook the rice according to the pack.</li><li>Toss cabbage and cucumber with vinegar, sesame oil, a pinch of salt and the sesame seeds; set aside.</li><li>Bring water, soy sauce, honey and ginger to the boil in a wide frying pan.</li><li>Add the onion and simmer gently for 5 minutes.</li><li>Add the chicken strips and cook 6–7 minutes, turning now and then.</li><li>Beat the eggs, pour them over the chicken, turn the heat low and let set under a lid for 2 minutes (slightly soft).</li><li>Spoon the rice into bowls, slide the chicken and egg on top and serve the salad alongside.</li></ol><blockquote class="note">Check the soy sauce label: plain soy sauce (soy, wheat, salt) is garlic-free, but "teriyaki" or "wok" sauces often are not.</blockquote></div>
+<div class="recipe"><div class="recipe-head"><span class="daypill">Thu</span><span class="tag pink small">VEG</span><h3>Warm salad with roast squash, crispy chickpeas, feta &amp; egg</h3></div><div class="meta">30 min · serves 2 · oven or air fryer + hob</div><h4>Ingredients</h4><p>½ organic butternut squash (about 500 g), diced (skin can stay on); 1 can chickpeas, drained and patted dry; 1 red onion, in wedges; 1 red pointed pepper, in pieces; 2 tsp olive oil; 1 tsp cumin, 1 tsp sweet paprika; 200 g spinach; 2 eggs; 125 g feta. Dressing: 100 g Greek yoghurt, juice of ½ lemon, ½ tsp dried mint, salt.</p><h4>Method</h4><ol class="steps"><li>Heat the oven to 220 °C (or the air fryer to 200 °C).</li><li>Toss squash, onion and pepper with 1 tsp oil and half the spices; roast 20–22 minutes.</li><li>Toss the chickpeas with 1 tsp oil and the rest of the spices and roast them for the last 12 minutes (or separately in the air fryer) until crispy.</li><li>Soft-boil the eggs for 7 minutes, cool and peel.</li><li>Stir the dressing together.</li><li>Divide the spinach between two plates and pile the warm vegetables and chickpeas on top so the spinach wilts slightly.</li><li>Crumble over the feta, add the halved eggs and drizzle with the dressing.</li></ol><blockquote class="note">The whole can of chickpeas and the second half of the squash are used up. Chickpeas are the only legume today and there is no cabbage.</blockquote></div>
+<div class="recipe"><div class="recipe-head"><span class="daypill">Fri</span><h3>British cottage pie with cauliflower mash</h3></div><div class="meta">30 min · serves 2 · hob + oven</div><h4>Ingredients</h4><p>300 g organic beef mince; 1 onion, chopped; 3 carrots, finely diced; 250 g mushrooms, sliced; 1 tbsp tomato paste; 1 tsp mustard (garlic-free); 1 tbsp soy sauce (from Wednesday); 1 tsp dried thyme; 100 ml water; pepper. Mash: 1 cauliflower, in florets; 150 g Greek yoghurt; nutmeg, salt; 50 g grated cheese.</p><h4>Method</h4><ol class="steps"><li>Boil the cauliflower in salted water for 10–12 minutes until soft; preheat the oven to 220 °C with grill.</li><li>Brown the mince in an ovenproof pan, about 5 minutes.</li><li>Add onion, carrot and mushrooms and cook 6 minutes more.</li><li>Stir in tomato paste, mustard, soy sauce, thyme and water and reduce for 5 minutes.</li><li>Drain the cauliflower well and mash with the yoghurt, nutmeg and salt.</li><li>Spread the mash over the mince, sprinkle with cheese and grill 8–10 minutes until golden.</li></ol><blockquote class="note">Skip Worcestershire sauce and gravy cubes: both contain garlic. A splash of soy sauce and mustard gives the same savoury depth. Cauliflower is the only cabbage-family vegetable today.</blockquote></div>
+</section>
+</div>
+<div class="band"><div class="wrap"><section class="section">
+<h2 class="section-label on-band">Shopping List</h2>
+<div class="stores"><div class="store"><div class="storehead">Albert Heijn</div><table><thead><tr><th>Product</th><th>Price</th><th>For</th></tr></thead><tbody><tr><td>Organic chicken breast, 300 g</td><td>€5.50</td><td>Wed</td></tr><tr><td>Organic beef mince, 300 g</td><td>€5.00</td><td>Fri</td></tr><tr><td>Turkey mince, 400 g</td><td>€4.99</td><td>Tue</td></tr><tr><td>Mushrooms, 250 g</td><td>€1.49</td><td>Fri</td></tr><tr><td>Cauliflower</td><td>€1.29</td><td>Fri</td></tr><tr><td>Spinach, 200 g</td><td>~€1.49</td><td>Thu</td></tr><tr><td>Cucumber</td><td>€0.89</td><td>Wed</td></tr><tr><td>Fresh ginger, small piece</td><td>€0.60</td><td>Wed</td></tr><tr><td>Red lentils, 400 g</td><td>~€1.49</td><td>Mon</td></tr><tr><td>Chickpeas, 1 can</td><td>€0.89</td><td>Thu</td></tr><tr><td>Sweetcorn, 1 small can</td><td>€1.00</td><td>Tue</td></tr><tr><td>Feta, 200 g</td><td>€2.29</td><td>Mon, Thu</td></tr><tr><td>Greek yoghurt, 500 g</td><td>€1.79</td><td>Tue, Thu, Fri</td></tr><tr><td>Free-range eggs, 10</td><td>€3.19</td><td>Mon, Wed, Thu</td></tr><tr><td>Grated cheese, 100 g</td><td>€1.50</td><td>Fri</td></tr><tr><td>Onions, 1 kg</td><td>€1.29</td><td>Mon, Wed, Fri</td></tr><tr><td>Red onions, 2</td><td>€0.70</td><td>Tue, Thu</td></tr><tr><td>Lemon + lime</td><td>€0.90</td><td>Mon, Tue, Thu</td></tr></tbody></table></div><div class="store alt"><div class="storehead">Aldi</div><table><thead><tr><th>Product</th><th>Price</th><th>For</th></tr></thead><tbody><tr><td>Red pointed peppers, 500 g</td><td>€1.99 (deal)</td><td>Tue, Thu</td></tr><tr><td>Pointed cabbage</td><td>€1.29 (deal, was €1.49)</td><td>Tue, Wed</td></tr><tr><td>Carrots, 500 g</td><td>€0.89</td><td>Mon, Fri</td></tr></tbody></table></div><div class="store"><div class="storehead">Lidl</div><table><thead><tr><th>Product</th><th>Price</th><th>For</th></tr></thead><tbody><tr><td>Organic butternut squash</td><td>€1.99 (deal)</td><td>Mon, Thu</td></tr></tbody></table></div></div>
+<div class="box" style="margin-top:20px"><h4 style="margin:0 0 8px 0;text-transform:uppercase;font-size:12px;color:var(--blue)">Pantry Staples</h4><p style="margin:0;font-size:14px">Olive oil / oil, sesame oil, sesame seeds, rice (120 g), plain soy sauce (garlic-free), honey, rice or white wine vinegar, tomato paste, garlic-free mustard, cumin, sweet paprika, smoked paprika (mild), dried oregano, dried mint, dried thyme, nutmeg, salt and pepper.</p></div>
+<p style="font-weight:700;margin-top:20px">Estimated total this week: approx. €42</p>
+<div class="warn">Garlic allergy: check labels of soy sauce, mustard, spice mixes (taco/fajita, ras el hanout), stock cubes, gravy and Worcestershire sauce for hidden garlic. Use pure single spices and water instead of stock.</div>
+<div class="tip">One squash and one pointed cabbage are each split over two days, so nothing is left over. The red lentils that remain keep for months in the cupboard.</div>
+</section></div></div>
+<div class="wrap"><footer>Weekly menu · week 47 · 2026</footer></div>
+</body>
+</html>
