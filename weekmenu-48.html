@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><clipPath id='r'><rect x='2' y='2' width='60' height='60' rx='12'/></clipPath></defs><g clip-path='url(%23r)'><rect x='2' y='2' width='60' height='60' fill='%23F2F0E8'/><rect x='2' y='2' width='60' height='10' fill='%23204482'/></g><rect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23111111' stroke-width='4'/><text x='32' y='46' font-family='monospace' font-size='30' font-weight='800' fill='%23111111' text-anchor='middle'>M</text><rect x='16' y='50' width='32' height='5' fill='%23204482'/></svg>">
+<title>Weekly Menu — Week 48</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#111111;
+    --paper:#F2F0E8;
+    --blue:#204482;
+    --pink:#e5b3b6;
+  }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background:var(--paper);
+    color:var(--black);
+    font-family:'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-weight:500;
+    line-height:1.5;
+    padding:0 0 80px 0;
+  }
+  a{ color:var(--blue); text-decoration:underline; text-underline-offset:3px; }
+  a:hover{ color:var(--black); }
+  .wrap{ max-width:1000px; margin:0 auto; padding:0 24px; }
+  .topbar{ background:var(--blue); height:8px; width:100%; }
+  header.hero{ padding:48px 0 30px 0; }
+  h1.title{
+    font-size:clamp(38px,8vw,72px);
+    line-height:1;
+    margin:0 0 4px 0;
+    text-transform:uppercase;
+    letter-spacing:-1px;
+    font-weight:800;
+    display:inline-block;
+    border-bottom:5px solid var(--black);
+    padding-bottom:6px;
+  }
+  h1.title span{ color:var(--blue); }
+  .dek{ margin-top:16px; font-size:16px; font-weight:500; max-width:520px; }
+  .subbar{ margin-top:20px; display:flex; flex-wrap:wrap; gap:8px; }
+  .tag{
+    background:#fff; color:var(--black); border:1.5px solid var(--black);
+    border-radius:20px; padding:5px 14px; font-size:13px;
+    text-transform:uppercase; letter-spacing:0.5px; font-weight:600;
+  }
+  .tag.blue{ background:var(--blue); color:#fff; border-color:var(--blue); }
+  .tag.pink{ background:var(--pink); color:var(--black); border-color:var(--black); }
+  .tag.small{ padding:2px 10px; font-size:10px; }
+  .section{ margin-top:56px; }
+  .section-label{
+    display:inline-block; color:var(--black); text-transform:uppercase;
+    font-size:26px; font-weight:800; letter-spacing:-0.5px; margin:0 0 24px 0;
+    border-bottom:4px solid var(--black); padding-bottom:4px;
+  }
+  .section-label.on-band{ border-bottom-color:var(--blue); color:var(--blue); }
+  ul.plain{ margin:0; padding-left:20px; font-weight:500; }
+  ul.plain li{ margin-bottom:10px; }
+  blockquote.note{
+    background:#fff; border-left:4px solid var(--blue); padding:12px 16px;
+    margin:16px 0 0 0; font-weight:500; font-size:14px;
+  }
+  table{ width:100%; border-collapse:collapse; background:transparent; }
+  th,td{ border-bottom:1px solid #C9C5B8; padding:9px 10px; text-align:left; font-size:14px; font-weight:500; }
+  th{ border-bottom:3px solid var(--black); text-transform:uppercase; font-size:12px; letter-spacing:0.5px; font-weight:700; padding-bottom:8px; }
+  tr:last-child td{ border-bottom:none; }
+  .overzicht-wrap{ background:#fff; border:1.5px solid var(--black); padding:6px 20px; }
+  .recipe{ background:#fff; border:1.5px solid var(--black); padding:22px 24px; margin-bottom:20px; }
+  .recipe:last-child{ margin-bottom:0; }
+  .recipe-head{ display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin-bottom:10px; }
+  .daypill{
+    background:var(--blue); color:#fff; font-size:12px; font-weight:700;
+    letter-spacing:0.5px; padding:4px 12px; border-radius:20px; text-transform:uppercase;
+  }
+  .recipe:nth-child(even) .daypill{ background:var(--black); }
+  .recipe h3{ margin:0; text-transform:uppercase; font-size:19px; font-weight:700; letter-spacing:-0.3px; display:inline; }
+  .recipe .meta{ font-size:12px; font-weight:600; color:#5b5648; text-transform:uppercase; }
+  .recipe h4{ margin:16px 0 8px 0; text-transform:uppercase; font-size:12px; font-weight:700; color:var(--blue); letter-spacing:0.5px; }
+  .recipe p{ font-weight:500; font-size:14.5px; margin:6px 0; }
+  .recipe ol.steps{ margin:0; padding-left:0; list-style:none; counter-reset:step; }
+  .recipe ol.steps li{ counter-increment:step; font-weight:500; font-size:14.5px; margin-bottom:8px; padding-left:30px; position:relative; }
+  .recipe ol.steps li::before{ content:counter(step); position:absolute; left:0; top:0; color:var(--blue); font-weight:800; font-size:13px; }
+  .band{ background:var(--pink); margin-top:56px; padding:48px 0; }
+  .band .section{ margin-top:0; }
+  .stores{ display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  @media (max-width:760px){ .stores{ grid-template-columns:1fr; } }
+  .store{ background:#fff; border:1.5px solid var(--black); padding:16px 18px 8px 18px; }
+  .store .storehead{ text-transform:uppercase; font-size:16px; font-weight:700; letter-spacing:-0.3px; border-bottom:3px solid var(--blue); padding-bottom:8px; margin-bottom:6px; }
+  .store.alt .storehead{ border-bottom-color:var(--black); }
+  .box{ background:#fff; border:1.5px solid var(--black); padding:20px 22px; }
+  .warn{ background:#fff; border-left:4px solid var(--black); padding:14px 18px; font-weight:600; font-size:14px; margin-top:24px; }
+  .warn::before{ content:"⚠ "; }
+  .tip{ background:#fff; border-left:4px solid var(--blue); padding:14px 18px; font-weight:500; font-size:14px; margin-top:14px; }
+  footer{ margin-top:64px; border-top:1.5px solid var(--black); padding-top:18px; text-align:center; font-size:12px; text-transform:uppercase; letter-spacing:1px; color:#5b5648; }
+</style>
+</head>
+<body>
+<div class="topbar"></div>
+<div class="wrap">
+<header class="hero">
+<h1 class="title">WEEKLY<span>MENU</span></h1>
+<p class="dek">Five dinners for two: mild chicken tikka skewers, a Tuscan bean &amp; kale soup, Swedish salmon hash, crispy tofu with peanut sauce and a light beef stroganoff. Mild, garlic-free, about 30 minutes each.</p>
+<div class="subbar"><span class="tag blue">23 – 27 Nov 2026</span><span class="tag">2 people</span><span class="tag">Mon — Fri</span><span class="tag pink">Week 48</span></div>
+</header>
+<section class="section">
+<h2 class="section-label">Weekly Overview</h2>
+<div class="overzicht-wrap"><table><thead><tr><th>Day</th><th>Dish</th><th>kcal</th><th>Protein</th><th>Type</th></tr></thead><tbody><tr><td>Monday</td><td>Mild chicken tikka skewers from the air fryer with roast cauliflower &amp; cucumber raita</td><td>~480</td><td>~45 g</td><td>Low-carb</td></tr><tr><td>Tuesday</td><td>Tuscan ribollita-light: white bean &amp; kale soup with poached egg &amp; Parmesan</td><td>~480</td><td>~30 g</td><td>Low-carb · Veg</td></tr><tr><td>Wednesday</td><td>Swedish laxpytt: salmon &amp; potato hash with leek, fried egg, dill &amp; beetroot</td><td>~640</td><td>~32 g</td><td>Carb day</td></tr><tr><td>Thursday</td><td>Indonesian-inspired crispy tofu with mild peanut sauce, roast broccoli &amp; quick pickle</td><td>~610</td><td>~38 g</td><td>Low-carb · Veg</td></tr><tr><td>Friday</td><td>Mild organic beef stroganoff with mushrooms, cauliflower rice &amp; beetroot salad</td><td>~490</td><td>~45 g</td><td>Low-carb</td></tr></tbody></table></div>
+</section>
+<section class="section">
+<h2 class="section-label">Recipes</h2>
+<div class="recipe"><div class="recipe-head"><span class="daypill">Mon</span><h3>Mild chicken tikka skewers with roast cauliflower &amp; raita</h3></div><div class="meta">25 min · serves 2 · air fryer + oven</div><h4>Ingredients</h4><p>300 g organic chicken breast, diced; 250 g low-fat quark (100 g for the marinade, 150 g for the raita); 1½ tsp garam masala (pure, garlic-free), ½ tsp turmeric, ½ tsp cumin, 1 tsp sweet paprika; 1 thumb fresh ginger, grated; juice of ½ lemon; 1 red pepper, in chunks; 1 onion, in wedges; ½ cauliflower, in florets; 1 tbsp oil; ½ cucumber; 1 tsp dried mint; salt, pepper; wooden skewers (optional).</p><h4>Method</h4><ol class="steps"><li>Preheat the oven to 220 °C.</li><li>Toss the cauliflower with ½ tbsp oil, a pinch of cumin and salt and roast for 20 minutes.</li><li>Mix 100 g quark with the garam masala, turmeric, cumin, paprika, half the ginger, the lemon juice and salt.</li><li>Stir in the chicken and marinate for 5–10 minutes.</li><li>Thread chicken, pepper and onion onto skewers (or leave loose) and drizzle with ½ tbsp oil.</li><li>Cook for 12–14 minutes in the air fryer at 200 °C, turning halfway.</li><li>Grate the cucumber, squeeze out the liquid and mix with 150 g quark, the mint, the rest of the ginger and salt.</li><li>Serve the skewers with the cauliflower and raita.</li></ol><blockquote class="note">Ready-made tikka pastes and tandoori mixes almost always contain garlic and chilli, so make the marinade yourself. The other half of the cauliflower is for Friday, the other half of the cucumber for Thursday.</blockquote></div>
+<div class="recipe"><div class="recipe-head"><span class="daypill">Tue</span><span class="tag pink small">VEG</span><h3>Tuscan ribollita-light with poached egg &amp; Parmesan</h3></div><div class="meta">30 min · serves 2 · hob</div><h4>Ingredients</h4><p>1 onion, chopped; 2 carrots, diced; 1 leek, in rings; 1 courgette, diced; 1 tbsp olive oil; 1 tbsp tomato paste; 1 can chopped tomatoes; 1 can white beans (cannellini), drained; 1 bag kale (450 g); 800 ml water; 1 tsp dried thyme, ½ tsp rosemary, 1 bay leaf; 4 eggs; 50 g Parmesan (or Grana Padano), grated; salt, pepper.</p><h4>Method</h4><ol class="steps"><li>Fry onion, carrot and leek in the oil in a large soup pan for 4 minutes.</li><li>Add courgette, tomato paste and herbs and cook 1 minute more.</li><li>Add the tomatoes, water and half the beans and bring to the boil.</li><li>Roughly mash the other half of the beans and stir them in; this makes the soup creamy.</li><li>Add the kale in batches and simmer gently for 10 minutes until wilted.</li><li>Season with salt and pepper and remove the bay leaf.</li><li>Make four hollows in the soup, crack in the eggs and poach with a lid for 5–6 minutes.</li><li>Ladle into bowls and sprinkle with the Parmesan.</li></ol><blockquote class="note">No stock cube (hidden garlic): Parmesan and tomato give plenty of flavour. White beans are the only legume today and kale the only cabbage; the whole bag and the whole can are used up.</blockquote></div>
+<div class="recipe"><div class="recipe-head"><span class="daypill">Wed</span><h3>Swedish laxpytt with fried egg, dill &amp; beetroot</h3></div><div class="meta">30 min · serves 2 · air fryer + hob · carb day</div><h4>Ingredients</h4><p>500 g potatoes, in 1.5 cm cubes (skin on is fine); 2 salmon fillets (about 250 g), diced; 1 leek, in rings; 1 onion, chopped; 1½ tbsp oil; 2 eggs; ½ bunch fresh dill; ½ lemon; ½ pack cooked beetroot (about 250 g), sliced; salt, pepper.</p><h4>Method</h4><ol class="steps"><li>Toss the potato cubes with 1 tbsp oil and salt and cook for 18–20 minutes in the air fryer at 200 °C, shaking halfway.</li><li>Meanwhile gently fry onion and leek in ½ tbsp oil in a large frying pan for 5 minutes.</li><li>Push the vegetables aside and fry the salmon cubes for 3–4 minutes until just cooked.</li><li>Fold in the potatoes and season with pepper, lemon zest and half the dill.</li><li>Fry the eggs sunny side up in a second pan.</li><li>Divide the hash between two plates, top each with an egg and serve with the beetroot and remaining dill.</li></ol><blockquote class="note">Pytt i panna is the Swedish leftovers hash; made with salmon it is called laxpytt. The other half of the beetroot and dill are for Friday. Keep leftover potatoes cool and dark.</blockquote></div>
+<div class="recipe"><div class="recipe-head"><span class="daypill">Thu</span><span class="tag pink small">VEG</span><h3>Crispy tofu with mild peanut sauce, roast broccoli &amp; quick pickle</h3></div><div class="meta">30 min · serves 2 · air fryer + oven</div><h4>Ingredients</h4><p>1 block tofu (about 500 g), patted dry and cubed; 1 tbsp cornflour; 2 tbsp soy sauce (plain); 1 tbsp oil; 1 broccoli (500 g), in florets; 2 red peppers, in strips; 2 carrots, in thin strips; ½ cucumber, in thin strips; 1 red onion, in thin rings; 3 tbsp vinegar; 2 tsp honey; salt. Peanut sauce: 3 tbsp peanut butter, 1 tbsp soy sauce, 1 tsp honey, juice of 1 lime, ½ thumb ginger, grated, about 5 tbsp hot water.</p><h4>Method</h4><ol class="steps"><li>Preheat the oven to 220 °C.</li><li>Mix carrot, cucumber and red onion with the vinegar, 1 tsp honey and a pinch of salt; leave as a quick pickle.</li><li>Toss the tofu with 1 tbsp soy sauce and the cornflour and cook for 15 minutes in the air fryer at 200 °C, shaking halfway.</li><li>Toss broccoli and pepper with the oil and 1 tbsp soy sauce and roast for 15 minutes in the oven.</li><li>Stir all peanut sauce ingredients until smooth, adding water until pourable.</li><li>Divide vegetables and tofu between two plates, spoon over the peanut sauce and serve with the drained pickle.</li></ol><blockquote class="note">Ready-made satay sauce and ketjap mixes often contain garlic and sambal, so make the sauce yourself from pure peanut butter. Tofu is the only legume today and broccoli the only cabbage; the cucumber and bag of carrots are now used up.</blockquote></div>
+<div class="recipe"><div class="recipe-head"><span class="daypill">Fri</span><h3>Mild organic beef stroganoff with cauliflower rice &amp; beetroot salad</h3></div><div class="meta">25 min · serves 2 · hob</div><h4>Ingredients</h4><p>300 g organic rump steak, in thin strips; 1 onion, in half rings; 250 g mushrooms, sliced; 1 tbsp oil; 1 tbsp sweet paprika; 1 tbsp tomato paste; 1 tsp mustard (garlic-free); 100 ml water; 250 g low-fat quark (rest from Monday); ½ cauliflower; ½ pack cooked beetroot (about 250 g), diced; rest of the dill; 1 tsp vinegar; fresh parsley; salt, pepper.</p><h4>Method</h4><ol class="steps"><li>Chop the cauliflower finely into "rice" (knife or food processor).</li><li>Mix the beetroot with the dill, vinegar and a pinch of salt.</li><li>Sear the beef in ½ tbsp hot oil for 2 minutes and remove from the pan.</li><li>Fry onion and mushrooms in the rest of the oil for 6 minutes.</li><li>Stir in paprika, tomato paste, mustard and water and simmer for 2 minutes.</li><li>Turn the heat to low, stir in the quark (do not let it boil) and return the beef to the pan.</li><li>Stir-fry the cauliflower rice for 4–5 minutes in a dry pan with salt.</li><li>Serve the stroganoff with the cauliflower rice and beetroot salad and sprinkle with parsley.</li></ol><blockquote class="note">Quark instead of sour cream saves a lot of calories; add it off the boil so it doesn't split. No ready-made stroganoff sauce (garlic). The cauliflower and beetroot from earlier in the week are now used up.</blockquote></div>
+</section>
+</div>
+<div class="band"><div class="wrap"><section class="section">
+<h2 class="section-label on-band">Shopping List</h2>
+<div class="stores"><div class="store"><div class="storehead">Albert Heijn</div><table><thead><tr><th>Product</th><th>Price</th><th>For</th></tr></thead><tbody><tr><td>Organic chicken breast, 300 g</td><td>€5.50</td><td>Mon</td></tr><tr><td>Organic rump steak, 300 g</td><td>~€6.99</td><td>Fri</td></tr><tr><td>Skinless salmon fillets, 2 (about 250 g)</td><td>€6.50</td><td>Wed</td></tr><tr><td>Tofu (organic), 500 g</td><td>€1.70</td><td>Thu</td></tr><tr><td>White mushrooms, 250 g</td><td>€1.49</td><td>Fri</td></tr><tr><td>Broccoli, 500 g</td><td>€1.29</td><td>Thu</td></tr><tr><td>Cauliflower</td><td>€1.29</td><td>Mon, Fri</td></tr><tr><td>Cucumber</td><td>€0.89</td><td>Mon, Thu</td></tr><tr><td>Cooked beetroot, 500 g</td><td>~€1.29</td><td>Wed, Fri</td></tr><tr><td>White beans, 1 can</td><td>€0.89</td><td>Tue</td></tr><tr><td>Chopped tomatoes, 1 can</td><td>€0.79</td><td>Tue</td></tr><tr><td>Free-range eggs, 6</td><td>~€1.99</td><td>Tue, Wed</td></tr><tr><td>Parmesan/Grana Padano, about 80 g</td><td>~€2.49</td><td>Tue</td></tr><tr><td>Fresh dill + parsley</td><td>€1.80</td><td>Wed, Fri</td></tr><tr><td>Onions, 1 kg</td><td>€1.29</td><td>Mon, Tue, Wed, Fri</td></tr><tr><td>Red onion, 1</td><td>€0.35</td><td>Thu</td></tr><tr><td>Lemon + lime</td><td>€0.95</td><td>Mon, Wed, Thu</td></tr><tr><td>Fresh ginger, small piece</td><td>€0.60</td><td>Mon, Thu</td></tr></tbody></table></div><div class="store alt"><div class="storehead">Aldi</div><table><thead><tr><th>Product</th><th>Price</th><th>For</th></tr></thead><tbody><tr><td>Leeks, 2</td><td>€0.78 (deal, €0.39 each, was €0.55)</td><td>Tue, Wed</td></tr><tr><td>Courgette</td><td>€0.59 (deal, was €0.72)</td><td>Tue</td></tr><tr><td>Red peppers, 500 g</td><td>€1.79 (deal)</td><td>Mon, Thu</td></tr><tr><td>Low-fat quark, 500 g</td><td>€0.89 (deal, was €0.95)</td><td>Mon, Fri</td></tr><tr><td>Kale, 450 g</td><td>€0.79 (deal, was €0.99)</td><td>Tue</td></tr><tr><td>Carrots, 500 g</td><td>€0.79</td><td>Tue, Thu</td></tr></tbody></table></div><div class="store"><div class="storehead">Lidl</div><table><thead><tr><th>Product</th><th>Price</th><th>For</th></tr></thead><tbody><tr><td>Potatoes, 1 kg</td><td>€1.49 (deal)</td><td>Wed (500 g)</td></tr></tbody></table></div></div>
+<div class="box" style="margin-top:20px"><h4 style="margin:0 0 8px 0;text-transform:uppercase;font-size:12px;color:var(--blue)">Pantry Staples</h4><p style="margin:0;font-size:14px">Olive oil / oil, plain soy sauce (garlic-free), pure peanut butter, honey, white wine or rice vinegar, cornflour, tomato paste, garlic-free mustard, garam masala (pure, garlic-free), turmeric, cumin, sweet paprika, dried mint, dried thyme, rosemary, bay leaf, salt and pepper, wooden skewers (optional).</p></div>
+<p style="font-weight:700;margin-top:20px">Estimated total this week: approx. €45</p>
+<div class="warn">Garlic allergy: check labels of soy sauce, mustard, garam masala, ready-made tikka/tandoori paste, satay sauce, stroganoff sauce, ras el hanout and stock cubes for hidden garlic. Use pure single spices and water instead of stock.</div>
+<div class="tip">One cauliflower, one cucumber and one pack of beetroot are each split over two days, and the 500 g quark covers Monday and Friday, so nothing is left over. The remaining 500 g potatoes keep for weeks in a cool, dark place.</div>
+</section></div></div>
+<div class="wrap"><footer>Weekly menu · week 48 · 2026</footer></div>
+</body>
+</html>

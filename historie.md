@@ -89,6 +89,20 @@ Formaat: week · dag · gerecht · keuken · eiwitbron · veg (V) / koolhydraatd
 - do Warme salade met geroosterde pompoen, krokante kikkererwten, feta, ei · mediterraan · kikkererwten/ei (V)
 - vr Cottage pie van bio-rundergehakt met bloemkoolpuree · Brits · rund
 
+## Week 48
+- ma Milde kip-tikka-spiesjes (airfryer) met geroosterde bloemkool en raita · Indiaas · kip
+- di Toscaanse ribollita-light: witte bonen-boerenkoolsoep met gepocheerd ei en Parmezaan · Italiaans · bonen/ei (V)
+- wo Zweedse laxpytt: zalm-aardappelhash met prei, ei, dille, bietjes · Scandinavisch · zalm/ei (K)
+- do Krokante tofu met milde pindasaus, geroosterde broccoli en atjar · Indonesisch · tofu (V)
+- vr Milde bio-rundvlees-stroganoff met champignons en bloemkoolrijst · Russisch/Oost-Europees · rund
+
+## Week 49
+- ma Kalkoenpiccata met citroen-kappertjessaus, geroosterde aubergine en spinazie · Italiaans · kalkoen
+- di Kikkererwten-spinaziekoekjes (airfryer) met wortel-granaatappelsalade, ei en citroen-kwarksaus · Midden-Oosters · kikkererwten/ei (V)
+- wo Milde Chinese gemberkip met snijbonen, spruitjes, ei en rijst · Chinees · kip/ei (K)
+- do Hongaarse paprikás met plantaardig gehakt, oesterzwammen en komkommer-dillesalade · Hongaars · vega gehakt/kwark (V)
+- vr Argentijnse bio-biefstuk met milde chimichurri, geroosterde spruiten en wortel · Argentijns · rund
+
 ## Patronen om bewust te vermijden (afgeleid uit bovenstaande)
 - Maandag is bijna altijd een kip-traybake (wk 34, 40, 41, 43, 45, 46): kies een andere vorm of eiwit.
 - Shakshuka op dinsdag: wk 37, 41, 43, 44, 45. Even niet meer.
@@ -96,3 +110,5 @@ Formaat: week · dag · gerecht · keuken · eiwitbron · veg (V) / koolhydraatd
 - Gevulde paprika/courgette en linzendahl komen ook vaak terug.
 - Nog weinig of niet gedaan: stoofpotjes, soep met brood en ei, bowls/salades met warme eiwitbron, vis (alleen wk 45), Scandinavisch/Frans/Marokkaans vaker dan 1x.
 - Week 47 deed soep (ma), bowl (di), Japans rijstgerecht (wo), warme salade (do), cottage pie (vr): de komende weken geen linzen-/pompoensoep, oyakodon of cottage pie herhalen; pompoen stond in wk 44 en 47.
+- Week 48 deed spiesjes (ma), bonen-koolsoep (di), hash (wo), tofu met pindasaus (do), stroganoff (vr): de komende weken geen ribollita, laxpytt/pyttipanna, tofu-saté of stroganoff herhalen; bloemkool stond in wk 47 en 48.
+- Week 49 deed piccata/schnitzeltjes in pan (ma), groentekoekjes-bowl (di), wok met rijst (wo), paprikás-stoof (do), biefstuk met chimichurri (vr): de komende weken geen kalkoenpiccata, kikkererwtenkoekjes, paprikás of chimichurri-biefstuk herhalen; spruiten stonden in wk 43, 45 en 49.
