@@ -103,6 +103,20 @@ Formaat: week · dag · gerecht · keuken · eiwitbron · veg (V) / koolhydraatd
 - do Hongaarse paprikás met plantaardig gehakt, oesterzwammen en komkommer-dillesalade · Hongaars · vega gehakt/kwark (V)
 - vr Argentijnse bio-biefstuk met milde chimichurri, geroosterde spruiten en wortel · Argentijns · rund
 
+## Week 50
+- ma Vietnamese warme kipsalade met spitskool, wortel, munt, pinda's · Vietnamees · kip
+- di Griekse ovenbonen (gigantes-stijl) met prei, spinazie, feta en dille-kwarkdip · Grieks · witte bonen/feta/kwark (V)
+- wo Lomo saltado: bio-biefstukreepjes met rode ui, puntpaprika, tomaat en krieltjes · Peruaans · rund (K)
+- do Okonomiyaki: spitskool-eierpannenkoek met wortel, bosui, kwark-mayo · Japans · ei/kwark (V)
+- vr Portugese kalkoenpan met puntpaprika, tomaatjes, boerenkool en citroen · Portugees · kalkoen
+
+## Week 51
+- ma Gentse waterzooi van bio-kip met prei en wortel · Belgisch · kip
+- di Mexicaanse sla-taco's met vega gehakt, zwarte bonen, mais, feta · Mexicaans · vega gehakt/bonen (V)
+- wo Milde bibimbap met bio-kipgehakt, spinazie, wortel, pickle, spiegelei · Koreaans · kip/ei (K)
+- do Linzenburgers (airfryer) met fattoush zonder brood en tahin-kwarkdip · Libanees · linzen/ei/feta (V)
+- vr Cubaanse picadillo van bio-rundergehakt met olijven/rozijnen op bloemkool-spinazierijst · Cubaans · rund
+
 ## Patronen om bewust te vermijden (afgeleid uit bovenstaande)
 - Maandag is bijna altijd een kip-traybake (wk 34, 40, 41, 43, 45, 46): kies een andere vorm of eiwit.
 - Shakshuka op dinsdag: wk 37, 41, 43, 44, 45. Even niet meer.
@@ -112,3 +126,5 @@ Formaat: week · dag · gerecht · keuken · eiwitbron · veg (V) / koolhydraatd
 - Week 47 deed soep (ma), bowl (di), Japans rijstgerecht (wo), warme salade (do), cottage pie (vr): de komende weken geen linzen-/pompoensoep, oyakodon of cottage pie herhalen; pompoen stond in wk 44 en 47.
 - Week 48 deed spiesjes (ma), bonen-koolsoep (di), hash (wo), tofu met pindasaus (do), stroganoff (vr): de komende weken geen ribollita, laxpytt/pyttipanna, tofu-saté of stroganoff herhalen; bloemkool stond in wk 47 en 48.
 - Week 49 deed piccata/schnitzeltjes in pan (ma), groentekoekjes-bowl (di), wok met rijst (wo), paprikás-stoof (do), biefstuk met chimichurri (vr): de komende weken geen kalkoenpiccata, kikkererwtenkoekjes, paprikás of chimichurri-biefstuk herhalen; spruiten stonden in wk 43, 45 en 49.
+- Week 50 deed warme salade-bowl (ma), bonen-ovenschotel (di), wok-pan met krieltjes (wo), hartige pannenkoek (do), kalkoen-stoofpan (vr): de komende weken geen okonomiyaki, lomo saltado, gigantes of Vietnamese kipsalade herhalen; spitskool stond in wk 44, 47 en 50.
+- Week 51 deed romige soep-stoof (ma), sla-taco's (di), bibimbap-bowl met rijst (wo), linzenburgers (do), picadillo-stoofje op bloemkoolrijst (vr): de komende weken geen waterzooi, sla-taco's/lettuce cups, bibimbap of linzenburgers herhalen; bloemkoolrijst stond in wk 37, 43 en 51, spinazie vrijwel elke week: wissel af met andere bladgroente.

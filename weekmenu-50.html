@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><clipPath id='r'><rect x='2' y='2' width='60' height='60' rx='12'/></clipPath></defs><g clip-path='url(%23r)'><rect x='2' y='2' width='60' height='60' fill='%23F2F0E8'/><rect x='2' y='2' width='60' height='10' fill='%23204482'/></g><rect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23111111' stroke-width='4'/><text x='32' y='46' font-family='monospace' font-size='30' font-weight='800' fill='%23111111' text-anchor='middle'>M</text><rect x='16' y='50' width='32' height='5' fill='%23204482'/></svg>">
+<title>Weekly Menu — Week 50</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#111111;
+    --paper:#F2F0E8;
+    --blue:#204482;
+    --pink:#e5b3b6;
+  }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background:var(--paper);
+    color:var(--black);
+    font-family:'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-weight:500;
+    line-height:1.5;
+    padding:0 0 80px 0;
+  }
+  a{ color:var(--blue); text-decoration:underline; text-underline-offset:3px; }
+  a:hover{ color:var(--black); }
+  .wrap{ max-width:1000px; margin:0 auto; padding:0 24px; }
+  .topbar{ background:var(--blue); height:8px; width:100%; }
+  header.hero{ padding:48px 0 30px 0; }
+  h1.title{
+    font-size:clamp(38px,8vw,72px);
+    line-height:1;
+    margin:0 0 4px 0;
+    text-transform:uppercase;
+    letter-spacing:-1px;
+    font-weight:800;
+    display:inline-block;
+    border-bottom:5px solid var(--black);
+    padding-bottom:6px;
+  }
+  h1.title span{ color:var(--blue); }
+  .dek{ margin-top:16px; font-size:16px; font-weight:500; max-width:520px; }
+  .subbar{ margin-top:20px; display:flex; flex-wrap:wrap; gap:8px; }
+  .tag{
+    background:#fff; color:var(--black); border:1.5px solid var(--black);
+    border-radius:20px; padding:5px 14px; font-size:13px;
+    text-transform:uppercase; letter-spacing:0.5px; font-weight:600;
+  }
+  .tag.blue{ background:var(--blue); color:#fff; border-color:var(--blue); }
+  .tag.pink{ background:var(--pink); color:var(--black); border-color:var(--black); }
+  .tag.small{ padding:2px 10px; font-size:10px; }
+  .section{ margin-top:56px; }
+  .section-label{
+    display:inline-block; color:var(--black); text-transform:uppercase;
+    font-size:26px; font-weight:800; letter-spacing:-0.5px; margin:0 0 24px 0;
+    border-bottom:4px solid var(--black); padding-bottom:4px;
+  }
+  .section-label.on-band{ border-bottom-color:var(--blue); color:var(--blue); }
+  ul.plain{ margin:0; padding-left:20px; font-weight:500; }
+  ul.plain li{ margin-bottom:10px; }
+  blockquote.note{
+    background:#fff; border-left:4px solid var(--blue); padding:12px 16px;
+    margin:16px 0 0 0; font-weight:500; font-size:14px;
+  }
+  table{ width:100%; border-collapse:collapse; background:transparent; }
+  th,td{ border-bottom:1px solid #C9C5B8; padding:9px 10px; text-align:left; font-size:14px; font-weight:500; }
+  th{ border-bottom:3px solid var(--black); text-transform:uppercase; font-size:12px; letter-spacing:0.5px; font-weight:700; padding-bottom:8px; }
+  tr:last-child td{ border-bottom:none; }
+  .overzicht-wrap{ background:#fff; border:1.5px solid var(--black); padding:6px 20px; }
+  .recipe{ background:#fff; border:1.5px solid var(--black); padding:22px 24px; margin-bottom:20px; }
+  .recipe:last-child{ margin-bottom:0; }
+  .recipe-head{ display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin-bottom:10px; }
+  .daypill{
+    background:var(--blue); color:#fff; font-size:12px; font-weight:700;
+    letter-spacing:0.5px; padding:4px 12px; border-radius:20px; text-transform:uppercase;
+  }
+  .recipe:nth-child(even) .daypill{ background:var(--black); }
+  .recipe h3{ margin:0; text-transform:uppercase; font-size:19px; font-weight:700; letter-spacing:-0.3px; display:inline; }
+  .recipe .meta{ font-size:12px; font-weight:600; color:#5b5648; text-transform:uppercase; }
+  .recipe h4{ margin:16px 0 8px 0; text-transform:uppercase; font-size:12px; font-weight:700; color:var(--blue); letter-spacing:0.5px; }
+  .recipe p{ font-weight:500; font-size:14.5px; margin:6px 0; }
+  .recipe ol.steps{ margin:0; padding-left:0; list-style:none; counter-reset:step; }
+  .recipe ol.steps li{ counter-increment:step; font-weight:500; font-size:14.5px; margin-bottom:8px; padding-left:30px; position:relative; }
+  .recipe ol.steps li::before{ content:counter(step); position:absolute; left:0; top:0; color:var(--blue); font-weight:800; font-size:13px; }
+  .band{ background:var(--pink); margin-top:56px; padding:48px 0; }
+  .band .section{ margin-top:0; }
+  .stores{ display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  @media (max-width:760px){ .stores{ grid-template-columns:1fr; } }
+  .store{ background:#fff; border:1.5px solid var(--black); padding:16px 18px 8px 18px; }
+  .store .storehead{ text-transform:uppercase; font-size:16px; font-weight:700; letter-spacing:-0.3px; border-bottom:3px solid var(--blue); padding-bottom:8px; margin-bottom:6px; }
+  .store.alt .storehead{ border-bottom-color:var(--black); }
+  .box{ background:#fff; border:1.5px solid var(--black); padding:20px 22px; }
+  .warn{ background:#fff; border-left:4px solid var(--black); padding:14px 18px; font-weight:600; font-size:14px; margin-top:24px; }
+  .warn::before{ content:"⚠ "; }
+  .tip{ background:#fff; border-left:4px solid var(--blue); padding:14px 18px; font-weight:500; font-size:14px; margin-top:14px; }
+  footer{ margin-top:64px; border-top:1.5px solid var(--black); padding-top:18px; text-align:center; font-size:12px; text-transform:uppercase; letter-spacing:1px; color:#5b5648; }
+</style>
+</head>
+<body>
+<div class="topbar"></div>
+<div class="wrap">
+<header class="hero">
+<h1 class="title">WEEKLY<span>MENU</span></h1>
+<p class="dek">Five dinners for two: a Vietnamese warm chicken salad, Greek baked beans, Peruvian lomo saltado, Japanese okonomiyaki and a Portuguese turkey pan. Mild, garlic-free, about 30 minutes each.</p>
+<div class="subbar"><span class="tag blue">7 – 11 Dec 2026</span><span class="tag">2 people</span><span class="tag">Mon — Fri</span><span class="tag pink">Week 50</span></div>
+</header>
+<section class="section">
+<h2 class="section-label">Weekly Overview</h2>
+<div class="overzicht-wrap"><table><thead><tr><th>Day</th><th>Dish</th><th>kcal</th><th>Protein</th><th>Type</th></tr></thead><tbody>
+<tr><td>Monday</td><td>Vietnamese warm chicken salad with pointed cabbage, carrot, mint, coriander &amp; peanuts</td><td>~460</td><td>~46 g</td><td>Low-carb</td></tr>
+<tr><td>Tuesday</td><td>Greek baked beans (gigantes-style) with leek, spinach, feta &amp; dill quark dip</td><td>~450</td><td>~33 g</td><td>Low-carb · Veg</td></tr>
+<tr><td>Wednesday</td><td>Peruvian lomo saltado: organic steak strips with red onion, pointed pepper, tomato &amp; baby potatoes</td><td>~580</td><td>~36 g</td><td>Carb day</td></tr>
+<tr><td>Thursday</td><td>Okonomiyaki: Japanese cabbage-egg pancake with carrot, spring onion &amp; quark mayo</td><td>~430</td><td>~31 g</td><td>Low-carb · Veg</td></tr>
+<tr><td>Friday</td><td>Portuguese turkey pan with pointed pepper, cherry tomatoes, kale &amp; lemon</td><td>~420</td><td>~47 g</td><td>Low-carb</td></tr>
+</tbody></table></div>
+</section>
+<section class="section">
+<h2 class="section-label">Recipes</h2>
+
+<div class="recipe"><div class="recipe-head"><span class="daypill">Mon</span><h3>Vietnamese warm chicken salad with pointed cabbage, mint &amp; peanuts</h3></div><div class="meta">25 min · serves 2 · hob</div><h4>Ingredients</h4><p>400 g organic chicken breast, in strips; 200 g pointed cabbage, very finely shredded; 2 carrots, julienned or coarsely grated; ½ cucumber, in strips; 2 spring onions, sliced; ½ pack mint and ½ pack coriander, roughly chopped; 40 g unsalted peanuts; 1 thumb fresh ginger, grated. Marinade: 1 tbsp soy sauce (garlic-free), 1 tsp honey. Dressing: juice of 2 limes, 1 tbsp soy sauce, 1 tbsp rice vinegar, 1 tsp honey, 1 tbsp oil. Plus 1 tbsp oil for frying, salt.</p><h4>Method</h4><ol class="steps"><li>Mix the chicken with the marinade and half the ginger and leave for 5 minutes.</li><li>Toast the peanuts in a dry pan for 2–3 minutes, let them cool and chop roughly.</li><li>Whisk the dressing with the rest of the ginger.</li><li>Toss cabbage, carrot, cucumber, spring onion and half the herbs in a large bowl with half the dressing.</li><li>Fry the chicken in 1 tbsp oil over high heat for 6–7 minutes until golden and cooked through.</li><li>Divide the salad between two plates and top with the warm chicken.</li><li>Pour over the rest of the dressing and scatter with peanuts and the remaining herbs.</li></ol><blockquote class="note">Fish sauce is swapped for soy sauce on purpose: some fish sauces contain garlic. The rest of the cabbage and carrots goes into Thursday's okonomiyaki.</blockquote></div>
+
+<div class="recipe"><div class="recipe-head"><span class="daypill">Tue</span><span class="tag pink small">VEG</span><h3>Greek baked beans with leek, spinach, feta &amp; dill quark dip</h3></div><div class="meta">30 min · serves 2 · oven + hob</div><h4>Ingredients</h4><p>1 can white beans (giant beans if available), drained and rinsed; 1 leek, in half rings; 450 g spinach; 1 can chopped tomatoes; 1 tbsp tomato paste; 150 g feta; 1 tsp dried oregano; ½ tsp cinnamon (optional, classic in gigantes); 1 tbsp olive oil; ½ lemon (juice + zest). Dip: 300 g low-fat quark, ½ cucumber (grated and squeezed), ½ pack dill, juice of ½ lemon, salt, pepper.</p><h4>Method</h4><ol class="steps"><li>Preheat the oven to 210 °C.</li><li>Soften the leek in the olive oil for 4 minutes in an ovenproof pan or casserole.</li><li>Add the spinach in batches and let it wilt (about 3 minutes).</li><li>Stir in tomato paste, chopped tomatoes, oregano, cinnamon, lemon zest, salt and pepper and simmer for 3 minutes.</li><li>Fold in the beans, crumble the feta on top and bake for 15 minutes until the feta colours lightly.</li><li>Meanwhile stir together the dip: quark, cucumber, chopped dill, lemon juice, salt and pepper.</li><li>Sprinkle the beans with a little dill and serve with the dip.</li></ol><blockquote class="note">One can of beans is the only legume today, and no cabbage. Protein comes from beans, feta and quark, so you reach about 30 g without eggs. Shop-bought tzatziki usually contains garlic; this dip doesn't.</blockquote></div>
+
+<div class="recipe"><div class="recipe-head"><span class="daypill">Wed</span><h3>Peruvian lomo saltado with organic steak &amp; baby potatoes</h3></div><div class="meta">30 min · serves 2 · air fryer + hob · carb day</div><h4>Ingredients</h4><p>300 g organic rump steak, in strips; 500 g baby potatoes, halved; 1 red onion, in wedges; 2 red pointed peppers, in strips; 150 g cherry tomatoes, halved; 2 tbsp soy sauce (garlic-free); 1 tbsp red wine vinegar; ½ tsp ground cumin; ¼ pack coriander, roughly chopped; 2 tbsp oil; salt, pepper.</p><h4>Method</h4><ol class="steps"><li>Toss the potatoes with 1 tbsp oil and salt and cook for 20 minutes in the air fryer at 200 °C; shake halfway.</li><li>Pat the steak strips dry and season with cumin, salt and pepper.</li><li>Sear the meat in ½ tbsp oil over high heat for 2 minutes and remove from the pan.</li><li>Fry the red onion and pointed pepper in the rest of the oil over high heat for 3 minutes.</li><li>Add the tomatoes and fry for 1 more minute.</li><li>Deglaze with soy sauce and vinegar, return the meat and warm through for 1 minute.</li><li>Fold in the potatoes (or serve them alongside) and sprinkle with coriander.</li></ol><blockquote class="note">The original contains garlic and ají chilli; this version is mild and garlic-free. Aldi has non-organic rump steak on offer this week (2 pieces, 250 g, €4.99). The other half of the peppers and tomatoes is for Friday.</blockquote></div>
+
+<div class="recipe"><div class="recipe-head"><span class="daypill">Thu</span><span class="tag pink small">VEG</span><h3>Okonomiyaki with pointed cabbage, carrot, spring onion &amp; quark mayo</h3></div><div class="meta">25 min · serves 2 · hob</div><h4>Ingredients</h4><p>6 eggs; 50 g flour; 400 g pointed cabbage (the rest of the head), very finely shredded; 2–3 carrots (the rest), coarsely grated; remaining spring onions, sliced; 1 tbsp oil. Sauce: 2 tbsp tomato paste, 1 tbsp soy sauce (garlic-free), 1 tsp honey, 1 tsp rice vinegar, 1 tbsp water. Topping: 200 g low-fat quark, 1 tbsp mayonnaise, a squeeze of lime or a dash of rice vinegar. 1 tbsp sesame seeds, salt.</p><h4>Method</h4><ol class="steps"><li>Whisk the eggs with the flour and a pinch of salt into a smooth batter.</li><li>Fold in the cabbage, carrot and half the spring onion.</li><li>Heat ½ tbsp oil in a frying pan and cook half the batter as a thick pancake for 5 minutes over medium heat with a lid on.</li><li>Flip it using a plate and cook for another 4 minutes; keep warm and cook the second one the same way.</li><li>Meanwhile stir the sauce and the quark mayo together separately.</li><li>Brush the pancakes with the sauce, spoon over the quark mayo and finish with the rest of the spring onion and the sesame seeds.</li></ol><blockquote class="note">Worcestershire sauce and ready-made okonomiyaki sauce often contain garlic; this homemade sauce doesn't. Cabbage is the only gassy ingredient today (no legumes).</blockquote></div>
+
+<div class="recipe"><div class="recipe-head"><span class="daypill">Fri</span><h3>Portuguese turkey pan with pointed pepper, tomatoes, kale &amp; lemon</h3></div><div class="meta">25 min · serves 2 · hob</div><h4>Ingredients</h4><p>400 g turkey breast, diced; 1 tbsp sweet paprika; ½ tsp mild smoked paprika; 1 bay leaf; 1 lemon (zest + juice); 1 red onion, in half rings; 2 red pointed peppers, in strips; 150 g cherry tomatoes; 300 g sliced kale; 100 ml water; ¼ pack coriander; 1½ tbsp olive oil; salt, pepper.</p><h4>Method</h4><ol class="steps"><li>Mix the turkey with both paprikas, lemon zest, juice of ½ lemon, ½ tbsp oil and salt; leave for 5 minutes.</li><li>Fry the turkey in ½ tbsp oil for 5–6 minutes until browned and cooked; remove from the pan.</li><li>Fry the red onion and pointed pepper in the rest of the oil for 3 minutes.</li><li>Add kale, bay leaf and water and braise for 6–7 minutes with a lid until the kale is tender.</li><li>Add the tomatoes and the turkey and warm through for 2 minutes.</li><li>Season with the rest of the lemon juice, salt and pepper and sprinkle with coriander.</li></ol><blockquote class="note">Real piri-piri is hot; this is a mild paprika-lemon version. Peppers, tomatoes, coriander and lemon are now used up.</blockquote></div>
+
+</section>
+</div>
+<div class="band"><div class="wrap"><section class="section">
+<h2 class="section-label on-band">Shopping List</h2>
+<div class="stores"><div class="store"><div class="storehead">Albert Heijn</div><table><thead><tr><th>Product</th><th>Price</th><th>For</th></tr></thead><tbody>
+<tr><td>Organic chicken breast, 400 g</td><td>€7.49</td><td>Mon</td></tr>
+<tr><td>Organic rump steak, 300 g</td><td>~€6.99</td><td>Wed</td></tr>
+<tr><td>Turkey breast, 400 g</td><td>€4.99</td><td>Fri</td></tr>
+<tr><td>Free-range eggs, 6</td><td>~€1.99</td><td>Thu</td></tr>
+<tr><td>Feta, 150 g</td><td>€1.99</td><td>Tue</td></tr>
+<tr><td>White (giant) beans, 1 can</td><td>€0.89</td><td>Tue</td></tr>
+<tr><td>Chopped tomatoes, 1 can</td><td>€0.79</td><td>Tue</td></tr>
+<tr><td>Pointed cabbage</td><td>€1.49</td><td>Mon, Thu</td></tr>
+<tr><td>Cucumber</td><td>€0.89</td><td>Mon, Tue</td></tr>
+<tr><td>Carrots, 500 g</td><td>€0.89</td><td>Mon, Thu</td></tr>
+<tr><td>Red onions, 2</td><td>€0.70</td><td>Wed, Fri</td></tr>
+<tr><td>Sliced kale, 300 g</td><td>~€1.39</td><td>Fri</td></tr>
+<tr><td>Baby potatoes, 500 g</td><td>~€1.49</td><td>Wed</td></tr>
+<tr><td>Limes, 2</td><td>€0.90</td><td>Mon, Thu</td></tr>
+<tr><td>Lemons, 2</td><td>€0.95</td><td>Tue, Fri</td></tr>
+<tr><td>Fresh ginger, small piece</td><td>€0.60</td><td>Mon</td></tr>
+<tr><td>Spring onions, 1 bunch</td><td>~€0.79</td><td>Mon, Thu</td></tr>
+<tr><td>Fresh mint, coriander, dill (3 packs)</td><td>~€2.37</td><td>Mon, Tue, Wed, Fri</td></tr>
+<tr><td>Unsalted peanuts, 200 g</td><td>~€1.49</td><td>Mon</td></tr>
+</tbody></table></div><div class="store alt"><div class="storehead">Aldi</div><table><thead><tr><th>Product</th><th>Price</th><th>For</th></tr></thead><tbody>
+<tr><td>Spinach, 450 g</td><td>€1.49 (deal, was €1.99)</td><td>Tue</td></tr>
+<tr><td>Leek, 1</td><td>€0.99 (deal, was €1.65)</td><td>Tue</td></tr>
+<tr><td>Mini vine tomatoes, 300 g</td><td>€1.99 (deal, was €2.59)</td><td>Wed, Fri</td></tr>
+<tr><td>Red pointed peppers, 500 g</td><td>€1.99</td><td>Wed, Fri</td></tr>
+<tr><td>Low-fat quark, 500 g</td><td>€1.49</td><td>Tue, Thu</td></tr>
+</tbody></table></div></div>
+<div class="box" style="margin-top:20px"><h4 style="margin:0 0 8px 0;text-transform:uppercase;font-size:12px;color:var(--blue)">Pantry Staples</h4><p style="margin:0;font-size:14px">Olive oil / oil, flour, soy sauce (garlic-free), rice vinegar, red wine vinegar, honey, tomato paste, mayonnaise, sesame seeds, ground cumin, sweet paprika, mild smoked paprika, dried oregano, cinnamon, bay leaf, salt and pepper.</p></div>
+<p style="font-weight:700;margin-top:20px">Estimated total this week: approx. €47 (nothing from Lidl this week)</p>
+<div class="warn">Garlic allergy: check labels of soy sauce, fish sauce, Worcestershire sauce, ready-made okonomiyaki sauce or tzatziki, piri-piri and gyros spice mixes, ras el hanout and stock cubes for hidden garlic. Use pure single spices and water instead of stock.</div>
+<div class="tip">The pointed cabbage and carrots are split Mon/Thu, the pointed peppers and tomatoes Wed/Fri, the cucumber Mon/Tue and the 500 g quark Tue/Thu, so nothing is left over.</div>
+</section></div></div>
+<div class="wrap"><footer>Weekly menu · week 50 · 2026</footer></div>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><clipPath id='r'><rect x='2' y='2' width='60' height='60' rx='12'/></clipPath></defs><g clip-path='url(%23r)'><rect x='2' y='2' width='60' height='60' fill='%23F2F0E8'/><rect x='2' y='2' width='60' height='10' fill='%23204482'/></g><rect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23111111' stroke-width='4'/><text x='32' y='46' font-family='monospace' font-size='30' font-weight='800' fill='%23111111' text-anchor='middle'>M</text><rect x='16' y='50' width='32' height='5' fill='%23204482'/></svg>">
+<title>Weekly Menu — Week 51</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#111111;
+    --paper:#F2F0E8;
+    --blue:#204482;
+    --pink:#e5b3b6;
+  }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background:var(--paper);
+    color:var(--black);
+    font-family:'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-weight:500;
+    line-height:1.5;
+    padding:0 0 80px 0;
+  }
+  a{ color:var(--blue); text-decoration:underline; text-underline-offset:3px; }
+  a:hover{ color:var(--black); }
+  .wrap{ max-width:1000px; margin:0 auto; padding:0 24px; }
+  .topbar{ background:var(--blue); height:8px; width:100%; }
+  header.hero{ padding:48px 0 30px 0; }
+  h1.title{
+    font-size:clamp(38px,8vw,72px);
+    line-height:1;
+    margin:0 0 4px 0;
+    text-transform:uppercase;
+    letter-spacing:-1px;
+    font-weight:800;
+    display:inline-block;
+    border-bottom:5px solid var(--black);
+    padding-bottom:6px;
+  }
+  h1.title span{ color:var(--blue); }
+  .dek{ margin-top:16px; font-size:16px; font-weight:500; max-width:520px; }
+  .subbar{ margin-top:20px; display:flex; flex-wrap:wrap; gap:8px; }
+  .tag{
+    background:#fff; color:var(--black); border:1.5px solid var(--black);
+    border-radius:20px; padding:5px 14px; font-size:13px;
+    text-transform:uppercase; letter-spacing:0.5px; font-weight:600;
+  }
+  .tag.blue{ background:var(--blue); color:#fff; border-color:var(--blue); }
+  .tag.pink{ background:var(--pink); color:var(--black); border-color:var(--black); }
+  .tag.small{ padding:2px 10px; font-size:10px; }
+  .section{ margin-top:56px; }
+  .section-label{
+    display:inline-block; color:var(--black); text-transform:uppercase;
+    font-size:26px; font-weight:800; letter-spacing:-0.5px; margin:0 0 24px 0;
+    border-bottom:4px solid var(--black); padding-bottom:4px;
+  }
+  .section-label.on-band{ border-bottom-color:var(--blue); color:var(--blue); }
+  ul.plain{ margin:0; padding-left:20px; font-weight:500; }
+  ul.plain li{ margin-bottom:10px; }
+  blockquote.note{
+    background:#fff; border-left:4px solid var(--blue); padding:12px 16px;
+    margin:16px 0 0 0; font-weight:500; font-size:14px;
+  }
+  table{ width:100%; border-collapse:collapse; background:transparent; }
+  th,td{ border-bottom:1px solid #C9C5B8; padding:9px 10px; text-align:left; font-size:14px; font-weight:500; }
+  th{ border-bottom:3px solid var(--black); text-transform:uppercase; font-size:12px; letter-spacing:0.5px; font-weight:700; padding-bottom:8px; }
+  tr:last-child td{ border-bottom:none; }
+  .overzicht-wrap{ background:#fff; border:1.5px solid var(--black); padding:6px 20px; }
+  .recipe{ background:#fff; border:1.5px solid var(--black); padding:22px 24px; margin-bottom:20px; }
+  .recipe:last-child{ margin-bottom:0; }
+  .recipe-head{ display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin-bottom:10px; }
+  .daypill{
+    background:var(--blue); color:#fff; font-size:12px; font-weight:700;
+    letter-spacing:0.5px; padding:4px 12px; border-radius:20px; text-transform:uppercase;
+  }
+  .recipe:nth-child(even) .daypill{ background:var(--black); }
+  .recipe h3{ margin:0; text-transform:uppercase; font-size:19px; font-weight:700; letter-spacing:-0.3px; display:inline; }
+  .recipe .meta{ font-size:12px; font-weight:600; color:#5b5648; text-transform:uppercase; }
+  .recipe h4{ margin:16px 0 8px 0; text-transform:uppercase; font-size:12px; font-weight:700; color:var(--blue); letter-spacing:0.5px; }
+  .recipe p{ font-weight:500; font-size:14.5px; margin:6px 0; }
+  .recipe ol.steps{ margin:0; padding-left:0; list-style:none; counter-reset:step; }
+  .recipe ol.steps li{ counter-increment:step; font-weight:500; font-size:14.5px; margin-bottom:8px; padding-left:30px; position:relative; }
+  .recipe ol.steps li::before{ content:counter(step); position:absolute; left:0; top:0; color:var(--blue); font-weight:800; font-size:13px; }
+  .band{ background:var(--pink); margin-top:56px; padding:48px 0; }
+  .band .section{ margin-top:0; }
+  .stores{ display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  @media (max-width:760px){ .stores{ grid-template-columns:1fr; } }
+  .store{ background:#fff; border:1.5px solid var(--black); padding:16px 18px 8px 18px; }
+  .store .storehead{ text-transform:uppercase; font-size:16px; font-weight:700; letter-spacing:-0.3px; border-bottom:3px solid var(--blue); padding-bottom:8px; margin-bottom:6px; }
+  .store.alt .storehead{ border-bottom-color:var(--black); }
+  .box{ background:#fff; border:1.5px solid var(--black); padding:20px 22px; }
+  .warn{ background:#fff; border-left:4px solid var(--black); padding:14px 18px; font-weight:600; font-size:14px; margin-top:24px; }
+  .warn::before{ content:"⚠ "; }
+  .tip{ background:#fff; border-left:4px solid var(--blue); padding:14px 18px; font-weight:500; font-size:14px; margin-top:14px; }
+  footer{ margin-top:64px; border-top:1.5px solid var(--black); padding-top:18px; text-align:center; font-size:12px; text-transform:uppercase; letter-spacing:1px; color:#5b5648; }
+</style>
+</head>
+<body>
+<div class="topbar"></div>
+<div class="wrap">
+<header class="hero">
+<h1 class="title">WEEKLY<span>MENU</span></h1>
+<p class="dek">Five dinners for two: a Flemish chicken waterzooi, Mexican lettuce tacos, a mild Korean bibimbap, Lebanese lentil burgers and a Cuban picadillo. Mild, garlic-free, about 30 minutes each.</p>
+<div class="subbar"><span class="tag blue">14 – 18 Dec 2026</span><span class="tag">2 people</span><span class="tag">Mon — Fri</span><span class="tag pink">Week 51</span></div>
+</header>
+<section class="section">
+<h2 class="section-label">Weekly Overview</h2>
+<div class="overzicht-wrap"><table><thead><tr><th>Day</th><th>Dish</th><th>kcal</th><th>Protein</th><th>Type</th></tr></thead><tbody>
+<tr><td>Monday</td><td>Ghent-style waterzooi with organic chicken, leek, carrot &amp; parsley</td><td>~480</td><td>~50 g</td><td>Low-carb</td></tr>
+<tr><td>Tuesday</td><td>Mexican lettuce tacos with veggie mince, black beans, corn, feta &amp; lime quark</td><td>~550</td><td>~38 g</td><td>Low-carb · Veg</td></tr>
+<tr><td>Wednesday</td><td>Mild Korean bibimbap with organic chicken mince, spinach, carrot, quick cucumber pickle &amp; fried egg</td><td>~620</td><td>~40 g</td><td>Carb day</td></tr>
+<tr><td>Thursday</td><td>Lebanese lentil burgers (air fryer) with bread-free fattoush &amp; tahini quark dip</td><td>~560</td><td>~37 g</td><td>Low-carb · Veg</td></tr>
+<tr><td>Friday</td><td>Cuban picadillo with organic beef mince, olives &amp; raisins on cauliflower-spinach rice</td><td>~600</td><td>~37 g</td><td>Low-carb</td></tr>
+</tbody></table></div>
+</section>
+<section class="section">
+<h2 class="section-label">Recipes</h2>
+
+<div class="recipe"><div class="recipe-head"><span class="daypill">Mon</span><h3>Ghent-style chicken waterzooi with leek &amp; carrot</h3></div><div class="meta">25 min · serves 2 · hob</div><h4>Ingredients</h4><p>400 g organic chicken breast, in 2–3 cm cubes; 2 leeks, thinly sliced; 3 carrots, in thin sticks; 700 ml water; 2 bay leaves, 1 tsp dried thyme, a pinch of nutmeg; 2 egg yolks (keep the whites for Thursday); 200–250 ml light cooking cream; 1 tbsp cornflour; 10 g butter; juice of ½ lemon; ½ pack parsley, chopped; salt, pepper.</p><h4>Method</h4><ol class="steps"><li>Melt the butter in a soup pan and gently soften the leek for 4 minutes.</li><li>Add carrot, water, bay leaves, thyme, nutmeg and salt and bring to the boil.</li><li>Add the chicken and let it poach gently for 10 minutes until cooked.</li><li>Meanwhile whisk the egg yolks with the cooking cream and cornflour.</li><li>Turn the heat low, stir a ladle of the cooking liquid into the cream mixture and pour it back into the pan.</li><li>Stir for 2 minutes until it thickens; don't let it boil again or the egg will split.</li><li>Season with lemon juice and pepper, remove the bay leaves and sprinkle with parsley.</li></ol><blockquote class="note">The original uses stock; stock cubes often contain garlic or onion powder, so this uses water and herbs. No potatoes, so it stays a low-carb day.</blockquote></div>
+
+<div class="recipe"><div class="recipe-head"><span class="daypill">Tue</span><span class="tag pink small">VEG</span><h3>Mexican lettuce tacos with veggie mince &amp; black beans</h3></div><div class="meta">20 min · serves 2 · hob</div><h4>Ingredients</h4><p>200 g plain plant-based mince; 1 can black beans, drained and rinsed; 1 small can corn, drained; 1 red pepper, diced; ½ red onion, finely chopped; ½ pack cherry tomatoes, quartered; 2 little gem lettuces, leaves separated; 50 g feta, crumbled; 200 g low-fat quark; 1 lime (zest + juice); ½ pack coriander; 1 tsp cumin, 1 tsp sweet paprika, ½ tsp mild smoked paprika, 1 tsp dried oregano; ½ tbsp oil, salt, pepper.</p><h4>Method</h4><ol class="steps"><li>Fry the veggie mince in the oil for 4 minutes until crumbly.</li><li>Add the pepper and half the red onion and fry for 3 minutes.</li><li>Stir in cumin, both paprikas and oregano and fry for 1 minute.</li><li>Add beans, corn and a splash of water and heat through for 3 minutes; season with salt and half the lime juice.</li><li>Mix the quark with lime zest, the rest of the lime juice and a pinch of salt.</li><li>Toss the tomatoes with the rest of the red onion and some coriander for a quick salsa.</li><li>Spoon the filling into the lettuce leaves and top with salsa, lime quark, feta and coriander.</li></ol><blockquote class="note">Ready-made taco or fajita seasoning almost always contains garlic and chilli, so this uses single spices. The beans are the only legume of the day; protein comes from veggie mince, beans, quark and feta.</blockquote></div>
+
+<div class="recipe"><div class="recipe-head"><span class="daypill">Wed</span><h3>Mild Korean bibimbap with organic chicken mince &amp; fried egg</h3></div><div class="meta">30 min · serves 2 · hob · carb day</div><h4>Ingredients</h4><p>120 g basmati or sushi rice; 300 g organic chicken mince; 2 eggs; 250 g spinach; 3 carrots, in thin strips or coarsely grated; ½ cucumber, thinly sliced; ½ bunch radishes, sliced; 1 thumb fresh ginger, grated; 2 tbsp soy sauce (garlic-free), 1 tsp honey. Pickle: 2 tbsp rice vinegar, 1 tsp honey, pinch of salt. Sauce: 1 tbsp tomato paste, 1 tbsp soy sauce, 1 tsp honey, 1 tsp sesame oil, 1 tsp rice vinegar, 1 tbsp water. 1 tbsp sesame seeds, 1 tbsp oil.</p><h4>Method</h4><ol class="steps"><li>Cook the rice according to the pack.</li><li>Mix cucumber and radish with the pickle ingredients and set aside.</li><li>Stir the sauce together in a small bowl.</li><li>Fry the carrot in ½ tsp oil for 3 minutes until just tender and set aside; then briefly wilt the spinach in the same pan and squeeze out.</li><li>Fry the chicken mince in ½ tbsp oil for 5 minutes until crumbly, add ginger, 2 tbsp soy sauce and 1 tsp honey and fry 2 more minutes until lightly caramelised.</li><li>Fry 2 eggs sunny side up in the remaining oil.</li><li>Divide the rice between two bowls, arrange carrot, spinach, pickle and chicken on top, add the egg, the sauce and sesame seeds.</li></ol><blockquote class="note">Gochujang contains chilli and often garlic; the tomato-soy-sesame sauce gives the same sweet-savoury taste without heat. The other half of the spinach goes into Friday's cauliflower rice.</blockquote></div>
+
+<div class="recipe"><div class="recipe-head"><span class="daypill">Thu</span><span class="tag pink small">VEG</span><h3>Lebanese lentil burgers with fattoush &amp; tahini quark dip</h3></div><div class="meta">30 min · serves 2 · air fryer</div><h4>Ingredients</h4><p>Burgers: 1 can lentils (well drained), 2 eggs + the 2 saved egg whites from Monday, 35 g rolled oats, 75 g feta, ½ red onion (finely chopped), ½ pack parsley (chopped), 1 tsp cumin, 1 tsp ground coriander, salt, pepper, 1 tbsp oil. Fattoush (no bread): ½ cucumber, ½ pack cherry tomatoes, 1 red pepper, ½ bunch radishes, seeds of 1 pomegranate, 25 g feta, juice of ½ lemon, 1 tbsp olive oil, 1 tsp sumac (optional). Dip: 300 g low-fat quark, 1 tbsp tahini, juice of ½ lemon, salt.</p><h4>Method</h4><ol class="steps"><li>Mash the lentils coarsely with a fork or stick blender (not to a purée).</li><li>Mix in eggs, egg whites, oats, crumbled feta, red onion, parsley, cumin, coriander, salt and pepper; rest for 5 minutes so the oats absorb moisture.</li><li>Shape 6 flat burgers, brush with oil and cook for 14 minutes in the air fryer at 200 °C; turn carefully halfway.</li><li>Meanwhile chop cucumber, tomatoes, pepper and radish and toss with pomegranate seeds, lemon juice, olive oil and sumac.</li><li>Stir the dip of quark, tahini, lemon juice and salt.</li><li>Serve the burgers on the fattoush with the dip and the rest of the feta.</li></ol><blockquote class="note">Monday's egg whites go in here, so nothing is wasted. One can of lentils is the only legume of the day and there's no cabbage. Ready-made falafel mix and garlic sauce contain garlic; plain tahini doesn't (still check the label).</blockquote></div>
+
+<div class="recipe"><div class="recipe-head"><span class="daypill">Fri</span><h3>Cuban picadillo with organic beef on cauliflower-spinach rice</h3></div><div class="meta">30 min · serves 2 · hob</div><h4>Ingredients</h4><p>300 g organic beef mince; 1 red onion, chopped; 1 red pepper, diced; 1 can chopped tomatoes; 1 tbsp tomato paste; 50 g pitted green olives (in brine), halved; 25 g raisins; 1 tbsp capers (optional); 1 tsp cumin, 1 tsp dried oregano, ½ tsp cinnamon, 1 bay leaf; 1 small cauliflower, grated into rice; 200 g spinach (rest from Wednesday); ½ pack coriander; 1 tbsp oil, salt, pepper.</p><h4>Method</h4><ol class="steps"><li>Brown the mince without oil in a deep frying pan for 4 minutes.</li><li>Add red onion and pepper and fry for 3 minutes.</li><li>Stir in cumin, oregano, cinnamon and tomato paste and fry for 1 minute.</li><li>Add chopped tomatoes, bay leaf, olives, raisins and capers and simmer gently for 10 minutes.</li><li>Meanwhile fry the cauliflower rice in 1 tbsp oil in another pan for 5 minutes, fold in the spinach until wilted and season with salt and pepper.</li><li>Taste the picadillo, remove the bay leaf and serve on the cauliflower-spinach rice with coriander.</li></ol><blockquote class="note">Picadillo is traditionally made with garlic; this version isn't. Deli or "marinated" olives often contain garlic: choose olives in water/brine. This uses up the spinach, peppers and coriander.</blockquote></div>
+
+</section>
+</div>
+<div class="band"><div class="wrap"><section class="section">
+<h2 class="section-label on-band">Shopping List</h2>
+<div class="stores"><div class="store"><div class="storehead">Albert Heijn</div><table><thead><tr><th>Product</th><th>Price</th><th>For</th></tr></thead><tbody>
+<tr><td>Organic chicken breast, 400 g</td><td>€7.49 (bonus: 10% off organic)</td><td>Mon</td></tr>
+<tr><td>Organic chicken mince, 300 g</td><td>~€4.99 (bonus: 10% off organic)</td><td>Wed</td></tr>
+<tr><td>Organic beef mince, 300 g</td><td>€5.00 (bonus: 10% off organic)</td><td>Fri</td></tr>
+<tr><td>Plain plant-based mince, 200 g</td><td>~€2.79</td><td>Tue</td></tr>
+<tr><td>Free-range eggs, 6</td><td>~€1.99</td><td>Mon, Wed, Thu</td></tr>
+<tr><td>Feta, 150 g</td><td>€1.99</td><td>Tue, Thu</td></tr>
+<tr><td>Black beans, 1 can</td><td>€0.89</td><td>Tue</td></tr>
+<tr><td>Lentils, 1 can</td><td>€0.89</td><td>Thu</td></tr>
+<tr><td>Corn, 1 small can</td><td>€1.00</td><td>Tue</td></tr>
+<tr><td>Chopped tomatoes, 1 can</td><td>€0.79</td><td>Fri</td></tr>
+<tr><td>Basmati rice, 400 g</td><td>~€1.29</td><td>Wed</td></tr>
+<tr><td>Pitted green olives (in brine), jar</td><td>~€1.49</td><td>Fri</td></tr>
+<tr><td>Light cooking cream, 250 ml</td><td>€1.20</td><td>Mon</td></tr>
+<tr><td>Leeks, 2</td><td>€1.60</td><td>Mon</td></tr>
+<tr><td>Little gem lettuce, 2</td><td>~€1.29</td><td>Tue</td></tr>
+<tr><td>Cucumber</td><td>€0.89</td><td>Wed, Thu</td></tr>
+<tr><td>Cherry tomatoes, 250 g</td><td>~€1.79</td><td>Tue, Thu</td></tr>
+<tr><td>Radishes, 1 bunch</td><td>~€0.89</td><td>Wed, Thu</td></tr>
+<tr><td>Pomegranate</td><td>~€0.99</td><td>Thu</td></tr>
+<tr><td>Cauliflower</td><td>€1.29</td><td>Fri</td></tr>
+<tr><td>Lemons, 2</td><td>€0.95</td><td>Mon, Thu</td></tr>
+<tr><td>Lime, 1</td><td>€0.45</td><td>Tue</td></tr>
+<tr><td>Red onions, 2</td><td>€0.70</td><td>Tue, Thu, Fri</td></tr>
+<tr><td>Fresh ginger, small piece</td><td>€0.60</td><td>Wed</td></tr>
+<tr><td>Parsley + coriander (2 packs)</td><td>~€1.58</td><td>Mon, Tue, Thu, Fri</td></tr>
+</tbody></table></div><div class="store alt"><div class="storehead">Aldi</div><table><thead><tr><th>Product</th><th>Price</th><th>For</th></tr></thead><tbody>
+<tr><td>Red peppers, 500 g (3)</td><td>€1.79 (deal)</td><td>Tue, Thu, Fri</td></tr>
+<tr><td>Carrots, 500 g</td><td>€0.89</td><td>Mon, Wed</td></tr>
+<tr><td>Spinach, 450 g</td><td>€1.99</td><td>Wed, Fri</td></tr>
+<tr><td>Low-fat quark, 500 g</td><td>€1.49</td><td>Tue, Thu</td></tr>
+</tbody></table></div></div>
+<div class="box" style="margin-top:20px"><h4 style="margin:0 0 8px 0;text-transform:uppercase;font-size:12px;color:var(--blue)">Pantry Staples</h4><p style="margin:0;font-size:14px">Olive oil / oil, butter, cornflour, rolled oats, tahini (garlic-free), soy sauce (garlic-free), rice vinegar, sesame oil, sesame seeds, honey, tomato paste, raisins, capers, ground cumin, ground coriander, sweet paprika, mild smoked paprika, dried oregano, dried thyme, bay leaves, cinnamon, nutmeg, sumac (optional), salt and pepper.</p></div>
+<p style="font-weight:700;margin-top:20px">Estimated total this week: approx. €51 (about €49 with AH's 10% organic bonus; nothing from Lidl this week)</p>
+<div class="warn">Garlic allergy: check labels of soy sauce, stock cubes, taco/fajita seasoning, gochujang, falafel mix, marinated olives, tahini and garlic sauces, ras el hanout and other spice mixes for hidden garlic. Use pure single spices and water instead of stock.</div>
+<div class="tip">Monday's egg whites go into Thursday's burgers, the spinach is split Wed/Fri, the peppers Tue/Thu/Fri, the cucumber, radishes and cherry tomatoes over two days each and the 500 g quark Tue/Thu, so nothing is left over.</div>
+</section></div></div>
+<div class="wrap"><footer>Weekly menu · week 51 · 2026</footer></div>
+</body>
+</html>
